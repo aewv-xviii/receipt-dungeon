@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89af670ffb74ef546b72e59514db3dec, type: 3}
+  m_Name: upgrade_auto_settlement
+  m_EditorClassIdentifier: 
+  id: auto_settlement
+  koreanName: "\uC790\uB3D9\uC815\uC0B0"
+  description: "5\uCD08\uB9C8\uB2E4 \uAC00\uC7A5 \uAC00\uAE4C\uC6B4 \uBAAC\uC2A4\uD130
+    \uC790\uB3D9 \uACF5\uACA9"
+  effectType: 6
+  value: 1
+  iconSprite: {fileID: -4138866146522230311, guid: f7fae7662f1d02e448d166e9ac42da89, type: 3}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f975694cb631c544a41ad026ce84acf, type: 3}
+  m_Name: enemy_taxi_def
+  m_EditorClassIdentifier: 
+  id: taxi
+  koreanName: "\uD0DD\uC2DC \uBBF8\uD130"
+  maxHealth: 18
+  moveSpeed: 2.05
+  scoreValue: 150
+  isBoss: 0
+  sprite: {fileID: -590389085450245662, guid: 5921755648a2ac847809c43c6d426f83, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  visualScale: {x: 0.72, y: 0.72}

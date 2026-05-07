@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8740cec26405dc2408d7e59a872abc1a, type: 3}
+  m_Name: card_point_bomb
+  m_EditorClassIdentifier: 
+  id: point_bomb
+  koreanName: "\uD3EC\uC778\uD2B8 \uD3ED\uD0C4"
+  englishName: Point Bomb
+  description: "\uC911\uC559 \uC8FC\uBCC0\uC744 \uD3ED\uBC1C\uB85C \uC815\uB9AC"
+  cooldown: 5.2
+  baseDamage: 24
+  areaRadius: 2.25
+  effectType: 3
+  iconSprite: {fileID: 6809379643993319176, guid: f7fae7662f1d02e448d166e9ac42da89, type: 3}

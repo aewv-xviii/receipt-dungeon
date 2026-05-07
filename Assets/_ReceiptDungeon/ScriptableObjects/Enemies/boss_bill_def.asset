@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f975694cb631c544a41ad026ce84acf, type: 3}
+  m_Name: boss_bill_def
+  m_EditorClassIdentifier: 
+  id: monthly_bill
+  koreanName: "\uC6D4\uB9D0 \uCCAD\uAD6C\uC11C \uBCF4\uC2A4"
+  maxHealth: 260
+  moveSpeed: 0.48
+  scoreValue: 1600
+  isBoss: 1
+  sprite: {fileID: -193190445765240220, guid: 5921755648a2ac847809c43c6d426f83, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  visualScale: {x: 1.35, y: 1.35}

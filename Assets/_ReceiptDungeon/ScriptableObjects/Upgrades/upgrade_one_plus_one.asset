@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89af670ffb74ef546b72e59514db3dec, type: 3}
+  m_Name: upgrade_one_plus_one
+  m_EditorClassIdentifier: 
+  id: one_plus_one
+  koreanName: "\uD3B8\uC758\uC810 1+1"
+  description: "\uCE74\uB4DC \uD6A8\uACFC 15% \uD655\uB960\uB85C 2\uD68C \uBC1C\uB3D9"
+  effectType: 1
+  value: 0.15
+  iconSprite: {fileID: 5829924405687699072, guid: f7fae7662f1d02e448d166e9ac42da89, type: 3}

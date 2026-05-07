@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89af670ffb74ef546b72e59514db3dec, type: 3}
+  m_Name: upgrade_delivery_save
+  m_EditorClassIdentifier: 
+  id: delivery_save
+  koreanName: "\uBC30\uB2EC\uBE44 \uC808\uC57D"
+  description: "\uBAAC\uC2A4\uD130 \uC774\uB3D9\uC18D\uB3C4 -15%"
+  effectType: 2
+  value: 0.15
+  iconSprite: {fileID: 1872620164959535164, guid: 5921755648a2ac847809c43c6d426f83, type: 3}

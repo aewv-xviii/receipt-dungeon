@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f975694cb631c544a41ad026ce84acf, type: 3}
+  m_Name: enemy_subscription_def
+  m_EditorClassIdentifier: 
+  id: subscription
+  koreanName: "\uAD6C\uB3C5 \uC720\uB839"
+  maxHealth: 26
+  moveSpeed: 1.34
+  scoreValue: 175
+  isBoss: 0
+  sprite: {fileID: -2421356057837906640, guid: 5921755648a2ac847809c43c6d426f83, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  visualScale: {x: 0.78, y: 0.78}
